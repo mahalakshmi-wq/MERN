@@ -1,0 +1,119 @@
+#Inline CSS
+<h1 style="color: red;">Hello World</h1>
+
+#Internal CSS
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        h1 {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World</h1>
+</body>
+</html>
+
+#External CSS
+<link rel="stylesheet" href="style.css">
+
+#Element Selector(Tag Name)
+
+h1 {
+    color: red;
+}
+
+#Class Selector(.)
+
+.heading {
+    color: green;
+    background-color: lightyellow;
+}
+
+#Id selector
+
+#title {
+    color: red;
+    font-size: 40px;
+}
+
+#Background properties
+body {
+    background-image: url("image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+background-color : blue;
+
+#Font Properties
+h1 {
+    font-size: 35px;
+    font-family: Arial;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#Text properties
+p {
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 30px;
+}
+
+#CSS Box Model
+.box {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 40px;
+}
+
+.box {
+    margin: 10px 20px 30px 40px;
+}
+
+.box {
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 40px;
+}
+.box {
+    padding: 20px;
+}
+
+.box {
+    border: 2px solid red;
+     border-radius: 15px;
+}
+dashed,dotted,double
+
+#Box Sizing
+
+box-sizing: content-box;(by default)
+box-sizing: border-box;
+
+#Display properties
+
+div {
+    display: block;
+}
+span {
+    display: inline;
+}
+display: inline-block;
+display: none;
+
+#CSS Units
+Unit	  Meaning	                                         Example
+px	    Pixels	                                           20px
+%	      Percentage of containing dimension	               50%
+em	    Relative to inherited/parent font size	           2em
+rem	    Relative to root font size	                       2rem
+vh	    Viewport height	                                   100vh
+vw	    Viewport width	                                   100vw
