@@ -110,10 +110,50 @@ display: inline-block;
 display: none;
 
 #CSS Units
-Unit	  Meaning	                                         Example
+Unit	  Meaning	                                     Example
 px	    Pixels	                                           20px
-%	      Percentage of containing dimension	               50%
+%	    Percentage of containing dimension	               50%
 em	    Relative to inherited/parent font size	           2em
 rem	    Relative to root font size	                       2rem
 vh	    Viewport height	                                   100vh
 vw	    Viewport width	                                   100vw
+
+#FlexBox properties
+display: flex                               Activates Flexbox
+flex-direction: row	                        Arranges items horizontally
+flex-direction: column	                    Arranges items vertically
+justify-content	                            Aligns items along the main axis
+align-items	                                Aligns items along the cross axis
+gap	                                        Adds space between items
+flex-wrap: wrap                             Moves items to another line if needed
+
+#Justify content
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+- flex-start –> items at the beginning.
+- center –> items in the center.
+- flex-end –> items at the end.
+- space-between –> equal space between items.
+- space-around –> space around each item.
+- space-evenly –> equal spacing between and around items.
+
+#CSS Grid
+
+.container {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    gap: 10px;
+}
+
+display: grid	                Activates Grid
+grid-template-columns	        Defines columns
+grid-template-rows	            Defines rows
+gap	                            Adds space between items
+column-gap	                    Space between columns
+row-gap	                        Space between rows
+grid-column	                    Controls how many columns an item occupies
+grid-row	                    Controls how many rows an item occupies
