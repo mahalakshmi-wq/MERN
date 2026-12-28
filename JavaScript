@@ -1,0 +1,193 @@
+#Variables
+
+let 
+var
+const
+
+#Data Types
+
+Data type            	Example
+String	              "Hello"
+Number	              100, 25.5
+Boolean	              true, false
+Undefined	            let x;
+Null	                let x = null;
+Object	              {name: "Maha"}
+Array	                [10, 20, 30]
+BigInt	              123456789n
+Symbol	              Symbol("id")
+
+#typeOf
+
+let name = "Maha";
+let age = 25;
+let isTrainer = true;
+
+console.log(typeof name); //string
+console.log(typeof age); //number
+console.log(typeof isTrainer); //boolean
+
+#Operators
+
+1.Arithmetic Operator -> +, -, *, /, %, **
+2.Comparison Operators
+
+let a = 10;
+let b = 20;
+
+console.log(a > b);
+console.log(a < b);
+console.log(a == b);
+console.log(a === b); (Compares along with type)
+console.log(a != b);
+
+3.Logical operators
+&&, ||, !
+
+4.conditional statements
+
+i) if condition:
+
+let age = 20;
+if (age >= 18) {
+    console.log("Eligible to vote");
+}
+
+ii)if else condition:
+
+let mark = 35;
+if (mark >= 50) {
+    console.log("Pass");
+} else {
+    console.log("Fail");
+}
+
+iii)else if ladder
+
+let mark = 85;
+if (mark >= 90) {
+    console.log("Grade A");
+} else if (mark >= 75) {
+    console.log("Grade B");
+} else if (mark >= 50) {
+    console.log("Grade C");
+} else {
+    console.log("Fail");
+}
+
+iv)switch statement
+
+let day = 2;
+switch (day) {
+    case 1:
+        console.log("Monday");
+        break;
+
+    case 2:
+        console.log("Tuesday");
+        break;
+
+    case 3:
+        console.log("Wednesday");
+        break;
+
+    default:
+        console.log("Invalid day");
+}
+
+5.Looping
+
+i) for loop
+
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+
+ii)while loop
+
+let i = 1;
+while (i <= 5) {
+    console.log(i);
+    i++;
+}
+
+iii)do while loop
+
+let i = 1;
+do {
+    console.log(i);
+    i++;
+} while (i <= 5);
+
+iv)for of loop
+
+let numbers = [10, 20, 30];
+for (let num of numbers) {
+    console.log(num);
+}
+
+v)for in loop
+
+let student = {
+    name: "Maha",
+    age: 25
+};
+for (let key in student) {
+    console.log(key, student[key]);
+}
+
+#Functions
+
+1.Normal function
+
+function add(a, b) {
+    return a + b;
+}
+let result = add(10, 20);
+console.log(result);
+
+2.Function with parameters
+
+function greet(name) {
+    console.log("Welcome " + name);
+}
+
+greet("Maha");
+greet("Rithick");
+
+3.Arrow function
+
+const add = (a, b) => {
+    return a + b;
+};
+console.log(add(10, 20));
+
+const add = (a, b) => a + b;
+
+#Arrays
+
+let numbers = [10, 20, 30, 40, 50];
+console.log(numbers);
+console.log(numbers[0]);
+console.log(numbers[2]);
+
+Method	                    Purpose
+push()	              Adds element at the end
+pop()	                Removes last element
+unshift()	            Adds element at the beginning
+shift()	              Removes first element
+includes()	          Checks whether element exists
+indexOf()	            Returns element index
+slice()	              Extracts a portion
+splice()	            Adds/removes elements
+
+#Object
+
+let student = {
+    name: "Maha",
+    age: 25,
+    department: "CSE"
+};
+console.log(student.name);
+console.log(student.age);
+console.log(student.department);
