@@ -1,8 +1,8 @@
 #Variables
 
-let 
-var
-const
+var → Function scope.
+let → Block scope.
+const → Block scope.
 
 #Data Types
 
@@ -191,3 +191,108 @@ let student = {
 console.log(student.name);
 console.log(student.age);
 console.log(student.department);
+
+#DOM Manipulation
+
+<h1 id="heading">Hello</h1>
+<button onclick="changeText()">Click Me</button>
+
+function changeText() {
+    document.getElementById("heading").innerText = "Welcome to JavaScript";
+}
+
+Method	                            Purpose
+getElementById()	         Selects an element by ID
+querySelector()	             Selects the first matching element
+querySelectorAll()	         Selects all matching elements
+createElement()	             Creates a new HTML element
+addEventListener()	         Registers an event handler
+
+#Events in JS
+
+Event	                       Description
+onclick	                When an element is clicked
+ondblclick	            When an element is double-clicked
+onmouseover	            When the mouse moves over an element
+onmouseout	            When the mouse leaves an element
+onkeydown	            When a keyboard key is pressed
+onkeyup	                When a keyboard key is released
+onchange	            When an input value changes and is committed
+oninput	                Whenever input content changes
+onsubmit	            When a form is submitted
+onload	                When a page or resource finishes loading
+
+<button id="btn">Click Here</button>
+<script>
+    document.getElementById("btn")
+        .addEventListener("click", function() {
+            alert("Button clicked!");
+        });
+</script>
+
+#ES6 Features
+
+Feature	                               Purpose
+let and const	                  Variable declarations
+Arrow functions	                  Shorter functions
+Template literals	              String interpolation
+Destructuring	                  Extract values
+Spread operator	                  Expand values
+Rest parameters	                  Collect arguments
+Default parameters	              Default values
+Classes	                          Object-oriented programming
+Modules	                          Code organization
+
+#Scope
+
+1.Global scope -> A variable declared outside all functions and blocks
+
+let name = "Mahalakshmi";
+function display() {
+    console.log(name);
+}
+display();
+console.log(name);
+
+2.Function scope -> Variables declared using var inside a function are accessible only inside that function.
+
+function display() {
+    var age = 25;
+    console.log(age);
+}
+
+display();
+
+console.log(age);
+
+3.Block scope
+
+if (true) {
+    let x = 10;
+    const y = 20;
+
+    console.log(x);
+    console.log(y);
+}
+
+#Hoisting
+
+var – hoisted and initialized with undefined.
+let – hoisted but cannot be accessed before initialization.
+const – hoisted but cannot be accessed before initialization.
+
+#Closure -> Inner function remembers and accesses variables from its outer function
+
+function outer() {
+    let count = 0;
+    function inner() {
+        count++;
+        console.log(count);
+    }
+    return inner;
+}
+
+let result = outer();
+result();
+result();
+result();
