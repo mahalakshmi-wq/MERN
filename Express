@@ -1,0 +1,45 @@
+step 1: create a folder
+
+mkdir todo-app
+cd todo-app
+
+step 2: initialize node.js
+
+npm init -y
+
+step 3 : Install packages
+
+npm install express mongoose cors dotenv
+npm install --save-dev nodemon
+
+step 4 : create server.js
+
+const express = require("express");
+
+const app = express();
+
+// Middleware
+app.use(express.json());
+
+// Test API
+app.get("/", (req, res) => {
+    res.send("Todo Backend is Running");
+});
+
+// Start server
+app.listen(5000, () => {
+    console.log("Server running on port 5000");
+});
+
+step 5 : Add scripts in package.json
+
+"scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+}
+
+step 6 : execute the backend
+
+npm run dev
+
+npm config set script-shell "C:\\Windows\\System32\\cmd.exe"
